@@ -1,5 +1,5 @@
 
-  # Password Comparison Page
+  # Password Comparison
 This project is a prototype of an emoji-based password authentication system.
 The aim is to explore whether using emojis can improve the usability and memorability of passwords compared with traditional text-based passwords.
 The system is implemented using React and Vite.
